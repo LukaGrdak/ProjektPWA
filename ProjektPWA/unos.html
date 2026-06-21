@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unos vijesti - debate</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="logo-row">
+            <a href="index.php" class="logo">
+                <span class="logo-icon"></span>
+                <span>debate</span>
+            </a>
+        </div>
+
+        <nav class="site-nav">
+            <ul>
+                <li><a href="index.php">HOME</a></li>
+                <li><a href="kategorija.php?kat=Mundo">MUNDO</a></li>
+                <li><a href="kategorija.php?kat=Deporte">DEPORTE</a></li>
+                <li><a href="administrator.php">ADMINISTRACIJA</a></li>
+                <li><a href="unos.html" class="active">UNOS VIJESTI</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="content">
+        <div class="container">
+            <div class="form-wrapper">
+
+                <h1>Unos nove vijesti</h1>
+
+                <form class="news-form" action="skripta.php" method="post" enctype="multipart/form-data">
+
+                    <div class="form-group">
+                        <label for="naslov">Naslov vjesti</label>
+                        <input type="text" id="naslov" name="naslov" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="kratki_sadrzaj">Kratki sadržaj vjesti (do 50 znakova)</label>
+                        <textarea id="kratki_sadrzaj" name="kratki_sadrzaj" class="short-text" maxlength="50" required></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="sadrzaj">Sadržaj vjesti</label>
+                        <textarea id="sadrzaj" name="sadrzaj" class="long-text" required></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="slika">Slika:</label>
+                        <input type="file" id="slika" name="slika" accept="image/*">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="kategorija">Kategorija vjesti</label>
+                        <select id="kategorija" name="kategorija">
+                            <option value="Mundo">Mundo</option>
+                            <option value="Deporte">Deporte</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group checkbox-group">
+                        <input type="checkbox" id="arhiva" name="arhiva" value="da">
+                        <label for="arhiva">Spremiti u arhivu:</label>
+                    </div>
+
+                    <div class="form-actions">
+                        <button type="reset" class="btn">Poništi</button>
+                        <button type="submit" class="btn btn-primary">Prihvati</button>
+                    </div>
+
+                </form>
+
+            </div>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-content">
+            <p>© Copyright EL DEBATE. Todos los derechos reservados.</p>
+            <p>Autor: Luka Grdak | Kontakt: lgrdak@tvz.hr | Godina izrade: 2026.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
